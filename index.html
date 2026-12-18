@@ -26,13 +26,13 @@ main{max-width:680px;margin:auto;padding:34px 14px 110px}
 .category.active{background:#e8c15a;color:#000}
 .card{background:#111;border:1px solid #4a3a17;border-left:4px solid #e8c15a;border-radius:22px;padding:16px;margin-bottom:14px}
 .card-top{display:flex;align-items:center;gap:12px}
-.avatar{width:62px;height:62px;border-radius:50%;border:2px solid #e8c15a;background:#000;display:flex;align-items:center;justify-content:center;color:#e8c15a;font-size:24px;font-weight:900;flex-shrink:0;overflow:hidden}
+.avatar{width:62px;height:62px;border-radius:50%;border:2px solid #e8c15a;background:#000;display:flex;align-items:center;justify-content:center;color:#e8c15a;font-size:17px;font-weight:900;flex-shrink:0;overflow:hidden;text-align:center}
 .avatar img{width:100%;height:100%;object-fit:cover}
 .card-info{flex:1;min-width:0}
 .badge{display:inline-block;background:#2b2110;color:#e8c15a;font-size:9px;font-weight:900;padding:5px 9px;border-radius:7px;margin-bottom:7px}
-.card-name{display:flex;align-items:center;gap:6px;font-weight:900;font-size:16px}
-.tick{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:#1d9bf0;color:#fff;font-size:12px;box-shadow:0 0 14px rgba(29,155,240,.9)}
-.wa-btn{border-radius:14px;padding:13px 16px;background:linear-gradient(135deg,#8a6420,#e8c15a,#fff0b8,#e8c15a);color:#000;font-weight:900;font-size:12px;text-decoration:none;flex-shrink:0}
+.card-name{display:flex;align-items:center;gap:6px;font-weight:900;font-size:15px;white-space:nowrap;overflow:hidden}
+.tick{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;min-width:19px;border-radius:50%;background:#1d9bf0;color:#fff;font-size:12px;box-shadow:0 0 14px rgba(29,155,240,.9)}
+.wa-btn{border-radius:14px;padding:13px 14px;background:linear-gradient(135deg,#8a6420,#e8c15a,#fff0b8,#e8c15a);color:#000;font-weight:900;font-size:12px;text-decoration:none;flex-shrink:0}
 .actions{display:flex;gap:9px;margin-top:14px}
 .actions a,.actions button{flex:1;height:43px;border:1px solid #333;border-radius:13px;background:#1c1c1c;color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;text-decoration:none}
 .hint{text-align:right;color:#888;font-size:11px;margin-top:12px;border-top:1px solid #2a2a2a;padding-top:11px}
@@ -43,14 +43,14 @@ main{max-width:680px;margin:auto;padding:34px 14px 110px}
 .box input,.box textarea{width:100%;padding:12px;border:1px solid #333;border-radius:11px;background:#111;color:#fff;margin:5px 0 10px}
 .box label{font-size:11px;font-weight:800}
 .red-btn{width:100%;height:46px;border:0;border-radius:11px;background:#ed101d;color:#fff;font-weight:800}
-.float-btn{position:fixed;right:18px;bottom:22px;width:58px;height:58px;border:0;border-radius:18px;background:#e8c15a;color:#000;font-size:32px;font-weight:900;z-index:200;box-shadow:0 0 22px rgba(232,193,90,.6);transition:transform .45s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s,border-radius .45s;will-change:transform}
+.float-btn{position:fixed;right:18px;bottom:22px;width:58px;height:58px;border:0;border-radius:18px;background:#e8c15a;color:#000;font-size:32px;font-weight:900;z-index:200;box-shadow:0 0 22px rgba(232,193,90,.6);transition:transform .45s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s,border-radius .45s}
 .float-btn:active{transform:scale(.92)}
 .float-btn.open{transform:rotate(135deg);background:#111;color:#e8c15a;border:1px solid #e8c15a;border-radius:50%}
 .float-btn.open:active{transform:rotate(135deg) scale(.92)}
-.overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:150;opacity:0;pointer-events:none;transition:opacity .35s ease}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:150;opacity:0;pointer-events:none;transition:opacity .35s}
 .overlay.show{opacity:1;pointer-events:auto}
-.panel{position:fixed;left:14px;right:14px;bottom:92px;max-width:520px;margin:auto;background:#0d0d0d;border:1.5px solid #e8c15a;border-radius:28px;padding:20px;z-index:160;opacity:0;transform:translateY(26px) scale(.97);transform-origin:bottom right;pointer-events:none;transition:opacity .35s ease,transform .45s cubic-bezier(.22,1,.36,1);will-change:transform,opacity}
-.panel.show{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+.panel{position:fixed;left:14px;right:14px;bottom:92px;max-width:520px;margin:auto;background:#0d0d0d;border:1.5px solid #e8c15a;border-radius:28px;padding:20px;z-index:160;opacity:0;transform:translateY(26px) scale(.97);transform-origin:bottom right;pointer-events:none;transition:opacity .35s,transform .45s cubic-bezier(.22,1,.36,1)}
+.panel.show{opacity:1;transform:none;pointer-events:auto}
 .nav-title{font-size:12px;font-weight:900;letter-spacing:2.5px;color:#aaa;margin-bottom:15px}
 .grid{display:flex;gap:12px;margin-bottom:12px}
 .nav-card{flex:1;position:relative;border:1px solid #2a2a2a;background:#141414;border-radius:22px;padding:20px 12px;text-align:center;color:#fff}
@@ -84,9 +84,9 @@ body.light .nav-card.dark{background:#000;color:#fff}
 <section id="midmanPage">
 <div class="hero"><img class="hero-logo" src="https://i.ibb.co/ns98TTjq/LOGO-MID-ZANX-BE47-AE6.png"><h1>LIST MIDMAN MALAYSIA ✨</h1><p class="subtext">"Biar duit terjamin, biar hati tak makin hancur."</p></div>
 <div class="search-box">🔍<input placeholder="Cari Midman..." oninput="searchMidman(this.value)"></div>
-<div class="categories"><button class="category active">SEMUA (8)</button><button class="category">MIDMAN (8)</button></div>
+<div class="categories"><button class="category active">SEMUA (17)</button><button class="category">MIDMAN (17)</button></div>
 <div id="list"></div>
-<div class="seo"><h2>List Midman Malaysia Rasmi & Trusted</h2><p>Senarai midman Malaysia trusted untuk jual beli akaun game, item digital dan topup: MID ZANX, MIDMAN BUBU, MID KUSA, MID LEX, MID MANZ, AJIMIXSTORE, KEYZZ GAMING dan MID GWEN.</p><h3>Midman FF, ML & Roblox</h3><p>Gunakan hanya nombor WhatsApp rasmi dalam senarai midman di atas.</p><h3>Cara Guna Midman</h3><p>Pembeli bayar kepada midman, penjual serahkan akaun, pembeli sahkan diterima, barulah duit dilepaskan.</p></div>
+<div class="seo"><h2>List Midman Malaysia Rasmi & Trusted</h2><p>Senarai midman Malaysia trusted untuk jual beli akaun game, item digital dan topup: SLRMYSHOP, MIDMAN MILO, MIDMAN KAITO, MID ZANX, MIDMAN BUBU, MID KUSA, BANI OJAN, MIDMAN AASHOP, AJIMIXSTORE, KEYZZ GAMING, MIDMAN ANOS, MID EPOL, MIDMAN AMIRA dan MIDMAN FAHIM.</p><h3>Midman FF, ML & Roblox</h3><p>Gunakan hanya nombor WhatsApp rasmi dalam senarai midman di atas.</p><h3>Cara Guna Midman</h3><p>Pembeli bayar kepada midman, penjual serahkan akaun, pembeli sahkan diterima, barulah duit dilepaskan.</p></div>
 </section>
 <section id="scammerPage">
 <div class="hero"><h1>SENARAI HITAM SCAMMER 🚨</h1></div>
@@ -110,7 +110,6 @@ body.light .nav-card.dark{background:#000;color:#fff}
 <div class="box">Midman ialah <b>orang tengah</b> dalam jual beli akaun game, topup dan item digital.<br><br>✔️ Pembeli terjamin dapat barang<br>✔️ Penjual pasti dapat duit<br>✔️ Duit ditahan midman sampai barang disahkan diterima<br><br><b>🔒 PERINGATAN:</b> Pastikan nombor midman sama dengan nombor rasmi dalam direktori ini sebelum bayar.</div>
 </section>
 </main>
-
 <div class="overlay" id="overlay" onclick="toggleNav()"></div>
 <div class="panel" id="panel">
 <div class="nav-title">🧭 NAVIGASI PANTAS</div>
@@ -127,29 +126,28 @@ body.light .nav-card.dark{background:#000;color:#fff}
 </div>
 </div>
 <button class="float-btn" id="floatBtn" onclick="toggleNav()">+</button>
-
 <script>
 var midmans=[
-["SLRMYSHOP.COM","601136871190","","","SLS"]],
-["MIDMAN MILO (PAGI)","60184035510","","","MP"]],
-["MIDMAN MILO (MALAM)","60187905510","","","MM"]],
-["MIDMAN KAITO","601139740407","","","K"]],
+["SLRMYSHOP.COM","601136871190","","","SLS"],
+["MIDMAN MILO (PAGI)","60184035510","","","MP"],
+["MIDMAN MILO (MALAM)","60187905510","","","MM"],
+["MIDMAN KAITO","601139740407","","","K"],
 ["MID ZANX","60175970694","https://t.me/FEEDBACK_ZANX","https://whatsapp.com/channel/0029VbCumPIKrWQy6Q9UHE18","https://i.ibb.co/ns98TTjq/LOGO-MID-ZANX-BE47-AE6.png"],
 ["MIDMAN BUBU","60175864458","","","B"],
 ["MID KUSA","601170130314","","","K"],
-["BANI OJAN","601162419670","","","L"],
-["MIDMAN AASHOP","60179981705","","","M"],
+["BANI OJAN","601162419670","","","BO"],
+["MIDMAN AASHOP","60179981705","","","AA"],
 ["AJIMIXSTORE","60183808201","","","A"],
 ["KEYZZ GAMING","601162626736","","","K"],
-["MIDMAN ANOS 1","601161324247","","","A (1)"]],
-["MIDMAN ANOS 2","601151228900","","","A (2)"]],
-["MID EPOL","601161324247","","","E"]],
-["EPOL BACKUP","601161324247","","","EB"]],
-["MIDMAN AMIRA","601161324247","","","A"]],
+["MIDMAN ANOS 1","601161324247","","","A1"],
+["MIDMAN ANOS 2","601151228900","","","A2"],
+["MID EPOL","601161324247","","","E"],
+["EPOL BACKUP","601161324247","","","EB"],
+["MIDMAN AMIRA","601161324247","","","A"],
 ["MIDMAN FAHIM","601161228654","","","F"]];
 var html="";
 for(var i=0;i<midmans.length;i++){var m=midmans[i];
-var av=m[4].length>1?'<img src="'+m[4]+'">':m[4];
+var av=m[4].indexOf("http")==0?'<img src="'+m[4]+'">':m[4];
 var fb=m[2]?'<a href="'+m[2]+'">FEEDBACK</a>':'<button onclick="alert(\'Feedback belum ada\')">FEEDBACK</button>';
 var ch=m[3]?'<a href="'+m[3]+'">CHANNEL</a>':'<button onclick="alert(\'Channel belum ada\')">CHANNEL</button>';
 html+='<div class="card" data-name="'+m[0].toLowerCase()+'"><div class="card-top"><div class="avatar">'+av+'</div><div class="card-info"><div class="badge">VERIFIED MIDMAN</div><div class="card-name">'+m[0]+' <span class="tick">✓</span></div></div><a class="wa-btn" href="https://wa.me/'+m[1]+'">WHATSAPP</a></div><div class="actions">'+fb+ch+'</div><div class="hint">Tekan untuk lihat profil →</div></div>';}
